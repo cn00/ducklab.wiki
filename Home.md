@@ -1,7 +1,3 @@
-<p align="center">
-  <a href="https://cn00.github.io/ducklab/vs-extension" rel="noopener">
- <img width=200px src="./vs-extension/assets/logo_dark.png" alt="Project logo"></a>
-</p>
 
 <!-- <h3 align="center">ducklab</h3> -->
 
@@ -14,12 +10,11 @@
 
 </div>
 
+<p align="center"> Interactive SQL Notebooks | Powered by DuckDB<br></p>
+
+<p align="center"><img align="center" width="1080" height="574" alt="duckcb" src="https://github.com/user-attachments/assets/a5fc94b1-550a-4a7c-bb3f-9dd0f1722f78" /></p>
+
 ---
-
-<p align="center"> Interactive SQL Notebooks | Powered by DuckDB
-    <br> 
-</p>
-
 ## 📝 Table of Contents
 
 - [📝 Table of Contents](#-table-of-contents)
@@ -54,9 +49,6 @@ select * from 'data.csv';
 ````
 
 Open a Markdown file with Ducklab in VS Code using **Open With**. The regular Markdown editor and preview remain available.
-
-<img width="1080" height="574" alt="duckcb" src="https://github.com/user-attachments/assets/a5fc94b1-550a-4a7c-bb3f-9dd0f1722f78" />
-
 
 ## 🏁 Getting Started <a name = "getting_started"></a>
 
